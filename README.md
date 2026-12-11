@@ -173,6 +173,10 @@ ascii-player/
 
 Идея вдохновлена роликом [@pythonascii](https://www.youtube.com/@pythonascii).
 
+## Лицензия
+
+ASCII Neon Player распространяется по [лицензии MIT](LICENSE).
+
 ---
 
 <p align="center">
