@@ -1,5 +1,7 @@
 # 🌸 ASCII Neon Player
 
+<p align="center"><strong>Русский</strong> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <b>Видео → живой неоновый ASCII-арт прямо в терминале.</b><br>
   24-битный цвет · полублоки · контуры · свечение в реальном времени
